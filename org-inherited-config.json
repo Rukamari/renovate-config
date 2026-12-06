@@ -5,9 +5,8 @@
   "requireConfig": "optional",
   "cloneSubmodules": true,
   "platformAutomerge": false,
-  "gitIgnoredAuthors": [
-    "114827586+autofix-ci[bot]@https://github.com"
-  ],
+  // Let Renovate update its branches after autofix.ci commits formatting changes.
+  "gitIgnoredAuthors": ["114827586+autofix-ci[bot]@users.noreply.github.com"],
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
   "lockFileMaintenance": {
